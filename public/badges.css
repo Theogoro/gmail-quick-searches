@@ -1,0 +1,139 @@
+.gsxs-section {
+  font-family: "Google Sans", Roboto, Arial, sans-serif;
+  color: #202124;
+  padding: 8px 0 4px;
+  margin: 0 0 4px;
+  border-bottom: 1px solid #e8eaed;
+}
+
+.gsxs-header {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 32px;
+  padding-right: 8px;
+  color: #5f6368;
+}
+
+.gsxs-header-toggle {
+  all: unset;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  height: 100%;
+  padding: 0 12px;
+  cursor: pointer;
+  font-family: inherit;
+  color: inherit;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+.gsxs-header-toggle:hover {
+  background: rgba(32, 33, 36, 0.059);
+  border-radius: 0 16px 16px 0;
+}
+
+.gsxs-header-add {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: #5f6368;
+  flex-shrink: 0;
+}
+
+.gsxs-header-add:hover {
+  background: rgba(32, 33, 36, 0.059);
+  color: #1a73e8;
+}
+
+.gsxs-caret {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+  color: #5f6368;
+  transition: transform 0.15s ease;
+}
+
+.gsxs-section.collapsed .gsxs-caret {
+  transform: rotate(-90deg);
+}
+
+.gsxs-header-label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gsxs-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.gsxs-section.collapsed .gsxs-list {
+  display: none;
+}
+
+.gsxs-item {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  padding-left: 26px;
+  padding-right: 16px;
+  cursor: pointer;
+  color: #202124;
+  font-size: 14px;
+  font-weight: 400;
+  border-top-right-radius: 16px;
+  border-bottom-right-radius: 16px;
+  user-select: none;
+  transition: background-color 0.08s ease;
+}
+
+.gsxs-item:hover {
+  background: rgba(32, 33, 36, 0.059);
+}
+
+.gsxs-item:active {
+  background: rgba(32, 33, 36, 0.102);
+}
+
+.gsxs-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-right: 18px;
+  color: #5f6368;
+  flex-shrink: 0;
+}
+
+.gsxs-label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gsxs-empty {
+  padding: 6px 26px;
+  color: #80868b;
+  font-size: 12px;
+  font-style: italic;
+}

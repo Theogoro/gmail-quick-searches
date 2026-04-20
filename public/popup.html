@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gmail Saved Searches</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Saved searches</h1>
+      </header>
+
+      <section id="list-section">
+        <ul id="saved-list" aria-live="polite"></ul>
+        <p id="empty-message" hidden>No saved searches yet.</p>
+      </section>
+
+      <section id="form-section">
+        <h2>New search</h2>
+        <form id="search-form">
+          <label>
+            <span>Name</span>
+            <input type="text" id="f-name" required placeholder="e.g. Unread from Alice" />
+          </label>
+          <label>
+            <span>From</span>
+            <input type="text" id="f-from" placeholder="sender@example.com" />
+          </label>
+          <label>
+            <span>To</span>
+            <input type="text" id="f-to" placeholder="recipient@example.com" />
+          </label>
+          <label>
+            <span>Subject</span>
+            <input type="text" id="f-subject" />
+          </label>
+          <label>
+            <span>Label</span>
+            <input type="text" id="f-label" />
+          </label>
+          <label>
+            <span>Keywords</span>
+            <input type="text" id="f-keywords" />
+          </label>
+          <div class="checkbox-row">
+            <label class="checkbox">
+              <input type="checkbox" id="f-unread" /> Unread only
+            </label>
+            <label class="checkbox">
+              <input type="checkbox" id="f-attachment" /> Has attachment
+            </label>
+          </div>
+          <p id="preview" class="preview" aria-live="polite"></p>
+          <p id="form-error" class="error" role="alert" hidden></p>
+          <button type="submit" id="save-btn">Save search</button>
+        </form>
+      </section>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

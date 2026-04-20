@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail Saved Searches",
+  "version": "0.1.0",
+  "description": "Create, save and reopen your most-used Gmail searches — also as in-Gmail badges.",
+  "action": {
+    "default_title": "Gmail Saved Searches",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["https://mail.google.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["badges.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["badges.css"],
+      "matches": ["https://mail.google.com/*"]
+    }
+  ]
+}
